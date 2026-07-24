@@ -1,0 +1,10 @@
+{
+  "name": "attendx-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "./start.sh",
+    "dev:server": "cd server && node server.js",
+    "dev:client": "cd client && npm run dev -- --host 0.0.0.0"
+  }
+}

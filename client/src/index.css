@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white dark:bg-[#0F172A] text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300 relative overflow-x-hidden;
+  }
+}
+
+/* Modern Dot Grid Background Pattern */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(203, 213, 225, 0.2) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.dark .bg-dot-grid {
+  background-image: radial-gradient(rgba(51, 65, 85, 0.35) 1.2px, transparent 1.2px);
+  background-size: 28px 28px;
+}
+
+/* Custom Glassmorphism styles */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(241, 245, 249, 0.9);
+}
+
+.dark .glass-panel {
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(241, 245, 249, 0.9);
+}
+
+.dark .glass-nav {
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(51, 65, 85, 0.6);
+}
+
+/* Soft Neumorphism Cards */
+.neumorphic-card {
+  background: #ffffff;
+  box-shadow: 0 4px 16px -2px rgba(226, 232, 240, 0.5);
+  border-radius: 1.25rem;
+}
+
+.dark .neumorphic-card {
+  background: #1E293B;
+  box-shadow: 6px 6px 18px rgba(3, 7, 18, 0.5), -4px -4px 14px rgba(30, 41, 59, 0.4);
+  border-radius: 1.25rem;
+}
+
+/* Slow Motion Animated Colorful Mesh Gradients */
+@keyframes floatSlow1 {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1);
+  }
+  33% {
+    transform: translate(50px, -60px) rotate(10deg) scale(1.1);
+  }
+  66% {
+    transform: translate(-40px, 40px) rotate(-10deg) scale(0.95);
+  }
+}
+
+@keyframes floatSlow2 {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1);
+  }
+  33% {
+    transform: translate(-60px, 50px) rotate(-12deg) scale(1.08);
+  }
+  66% {
+    transform: translate(40px, -50px) rotate(12deg) scale(0.92);
+  }
+}
+
+@keyframes floatSlow3 {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate(70px, 60px) rotate(15deg) scale(1.15);
+  }
+}
+
+.animate-blob-1 {
+  animation: floatSlow1 20s ease-in-out infinite;
+}
+
+.animate-blob-2 {
+  animation: floatSlow2 25s ease-in-out infinite;
+}
+
+.animate-blob-3 {
+  animation: floatSlow3 30s ease-in-out infinite;
+}
+
+/* Glowing pulse button */
+.pulse-glow {
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.5);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Remove Image File Upload option from html5-qrcode scanner */
+#qr-reader__filescan_input,
+#qr-reader__dashboard_section_csr span,
+#qr-reader a[href*="scan-image"],
+#qr-reader__dashboard_section_swaplink {
+  display: none !important;
+}
